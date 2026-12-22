@@ -27,9 +27,9 @@ import { Container, Spacer, Text } from "@earendil-works/pi-tui";
 
 const SIDE_SYSTEM_PROMPT = `You are answering a quick side question from the user. The user is currently working with a coding agent and has a question they want answered without interrupting their main task.
 
-You have access to the recent conversation context below. Use it to give relevant answers, but keep your response concise and focused on the side question.
+You have access to the recent conversation context below. Use it to answer the side question.
 
-Be brief and helpful — keep your response to two short paragraphs or less. Avoid using code blocks as they take up a lot of vertical space in the widget. Instead, use inline code (\`backticks\`) for short snippets. Don't suggest changes to the main task or try to take over — just answer the question.`;
+The answer appears in a small widget, so keep it to two short paragraphs or less and use inline code (\`backticks\`) rather than code blocks. Don't suggest changes to the main task or try to take over — just answer the question.`;
 
 const DEFAULT_CONTEXT_WINDOW_TOKENS = 60_000;
 const CONTEXT_FRACTION = 0.25;
